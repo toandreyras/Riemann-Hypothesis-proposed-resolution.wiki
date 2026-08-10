@@ -2,7 +2,6 @@ This project proposes a comprehensive, multi-layered mathematical framework that
 
 This system of equations is used to solve the problem:
 
->
 $$
 \begin{aligned}
 & \mathcal{S}_{\Lambda}(\mathbb{A})=P_{\Lambda}^{\perp}\mathcal{S}_{0}(\mathbb{A})P_{\Lambda}^{\perp} && \text{(1.1)} \\
@@ -27,9 +26,47 @@ $$
 \end{cases}
 \end{aligned} 
 $$
-
-
-
+$$
+\begin{aligned}
+(1.4,1.5) \begin{cases}  
+& \mathcal{E}_{(\mathrm{Spec}\,\mathbb{Z})_{\mathbb{F}_1}} \cong C_p \times \mathcal{P}_{\text{perfectoid}} && \text{(3.1)} \\
+& C_p = \mathbb{R}_+^\times / p^\mathbb{Z} \quad (\text{where } \log \mu = \log p) && \text{(3.2)} \\
+& L^2(C_p) = \overline{\Sigma_p E(\mathcal{S}_{ev}^0)} \oplus L^2(\mathcal{P}_{\text{perfectoid}}) && \text{(3.3)} \\
+& \dim(L^2(\mathcal{P}_{\text{perfectoid}})) > 0 \Longrightarrow \overline{\Sigma_p E(\mathcal{S}_{ev}^0)} \subsetneq L^2(C_p) && \text{(3.4)} \\
+\end{cases}
+\end{aligned} 
+$$
+$$
+\begin{aligned}
+(1.8) \begin{cases}  
+& (\mathrm{Spec}\,\mathbb{Z})_{\mathbb{F}_1}(\mathbb{C}) \cong \prod_p \mathrm{Tors}(\mathbb{Q}_p^\times) \times \mathrm{Tors}(\mathbb{C}^\times) && \text{(4.1)}\\  
+& X_{FF, \mathbb{R}} \cong (\mathrm{Spec}\,\mathbb{Z})_{\mathbb{F}_1}(\mathbb{C}) / \sim && \text{(4.2)}\\  
+& \mathrm{Spec}(L_{prolate}) \hookrightarrow \mathrm{Pic}(X_{FF, \mathbb{R}}) \cong H^1(\text{Scaling Site}) && \text{(4.3)}\\  
+\end{cases}
+\end{aligned} 
+$$
+$$
+\begin{aligned}
+(1.9) \begin{cases} 
+& R_c = P_{\Lambda, c} \hat{P}_{\Lambda, c} P_{\Lambda, c} && \text{(5.1)}\\
+& \mathcal{H}_{\infty} = \varprojlim_{c} \mathcal{H}_c(\log \mu) \quad \text{with projectors } { P_{c,c'}} && \text{(5.2)}\\
+& \mathcal{F}_p = \mathbb{F}_1[T^{\mathbb{Z}[1/p]_+}] && \text{(5.3)}\\
+& \mathrm{Pic}_{\infty} = \varprojlim_{c} \mathrm{Pic}_c(X_{FF, \mathbb{R}}) \quad \text{with descent morphisms } { \pi_{c,c'}} && \text{(5.4)}\\
+& \mathcal{R}_\infty: \varprojlim_{c} \mathrm{Spec}(R_c) \xrightarrow{\cong} \varprojlim_{c} \mathrm{Pic}_c(X_{FF, \mathbb{R}})  && \text{(5.5)}\\
+\end{cases}
+\end{aligned} 
+$$
+$$
+\begin{aligned}
+(1.10) \begin{cases}
+& \mathcal{M}_{FW}: MT(\mathrm{Spec}\,\mathbb{Z})_{\mathbb{F}_1} \xrightarrow{\cong} \mathrm{Rep}_{\mathrm{Tannaka}}(\mathrm{Gal}(\mathcal{C}/\widehat{\mathbb{N}})) && \text{(6.1)}\\
+& \mathrm{Ind}_{\text{Fredholm}}(D_{\mathcal{C}}) = W_\Lambda(f, f^{\ast}) \equiv \chi_{\text{Euler}}(MT) && \text{(6.2)}\\
+& \mathcal{D}_{\text{Poincare}}: H^i(\mathcal{C}) \times H^{2-i}(\mathcal{C}) \to {\mathrm{R}^{\ast}_+} \Longrightarrow (s \mapsto 1-\bar{s}) && \text{(6.3)}\\ 
+& N(T) = \mathrm{Tr}_{\text{Lefschetz}}(\exp(-t D_{\mathcal{C}}^2)) \sim \frac{T}{2\pi}\log\left(\frac{T}{2\pi e}\right) && \text{(6.4)}\\
+& R^i\pi_*\mathcal{O}_{\mathcal{C}} = 0 \quad \forall i > 0 \Longrightarrow H^1 \text{ strictly isolated} && \text{(6.5)}
+\end{cases}
+\end{aligned} 
+$$
 
 #RiemannHypothesis #RH #ClayMath
 

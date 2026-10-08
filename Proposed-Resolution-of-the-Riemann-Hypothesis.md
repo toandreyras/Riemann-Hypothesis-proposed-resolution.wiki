@@ -1,6 +1,8 @@
 This project proposes a comprehensive, multi-layered mathematical framework that provides an exact and rigorous resolution to the Riemann Hypothesis (RH). Historically, approaches seeking to map the non-trivial zeros of the Riemann zeta function to the spectrum of a self-adjoint operator (Hilbert-Pólya conjecture) encountered insurmountable asymptotic Sobolev divergences in the continuum limit and lacked a natural derivation for the $$s \to 1-s$$ functional symmetry. This project overcomes these barriers by integrating non-commutative geometry (the Scaling Site), Arakelov theory, perfectoid spaces, and absolute geometry over the field with one element ($$\mathbb{F}_1$$).
 
-This system of equations is used to solve the problem:
+This system of equations (Version 8.10.2026) is used to solve the problem:
+
+---
 
 $$
 \begin{aligned}
@@ -17,6 +19,8 @@ $$
 \end{aligned}
 $$
 
+---
+
 $$
 \begin{aligned} 
 (1.2) \begin{cases}  
@@ -26,6 +30,9 @@ $$
 \end{cases}
 \end{aligned} 
 $$
+
+---
+
 $$
 \begin{aligned}
 (1.4,1.5) \begin{cases}  
@@ -36,6 +43,9 @@ $$
 \end{cases}
 \end{aligned} 
 $$
+
+---
+
 $$
 \begin{aligned}
 (1.8) \begin{cases}  
@@ -45,6 +55,9 @@ $$
 \end{cases}
 \end{aligned} 
 $$
+
+---
+
 $$
 \begin{aligned}
 (1.9) \begin{cases} 
@@ -56,6 +69,9 @@ $$
 \end{cases}
 \end{aligned} 
 $$
+
+---
+
 $$
 \begin{aligned}
 (1.10) \begin{cases}
@@ -68,8 +84,13 @@ $$
 \end{aligned} 
 $$
 
-#RiemannHypothesis #RH #ClayMath
+---
+
+#RiemannHypothesis #ClayMath
+
+UPD: Version 10.7.2026 (V7), https://github.com/toandreyras/Riemann-Hypothesis/wiki/Vlasov%E2%80%93Quasi-Riemann-Hypothesis-Resolution
+
+---
 
 ## Licensing
-The source code and mathematical formulas in this repository are licensed under the MIT License. 
-The text content is licensed under the CC BY-NC 4.0 License.
+The source code and mathematical formulas in this repository are licensed under the GNU Affero General Public License v3 (AGPL-3.0). The text content is licensed under the CC BY-NC 4.0 License.

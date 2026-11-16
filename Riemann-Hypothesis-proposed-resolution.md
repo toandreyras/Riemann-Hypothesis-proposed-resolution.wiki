@@ -1,6 +1,4 @@
-# Vlasov Riemann Hypothesis Master System
-
-## Version 15 November 2026, V10.3/R10.3
+# Vlasov Riemann Hypothesis Master System, Version 15 November 2026, V10.3/R10.3
 
 **An Analytic–Variational–Spectral System of Reductions with a `Task 40` Zero-Free Input Layer**
 
@@ -518,16 +516,15 @@ Accordingly, `R10.3` is not a completed proof of the Riemann Hypothesis. Its pur
 
 ## References and links
 
-1. **Vlasov, A. (2026).** *Vlasov–Quasi-Riemann Hypothesis Resolution*, Version V7, 7 October 2026.
+[1] **Vlasov, A. (2026).** *Vlasov–Quasi-Riemann Hypothesis Resolution*, Version V7, 7 October 2026.
 https://github.com/toandreyras/Riemann-Hypothesis-proposed-resolution/wiki/Proposed-Resolution-of-the-Riemann-Hypothesis%0A%5B1%5D%20
 
-2. **Vlasov, A. (2026).** *Riemann Hypothesis Master system V10*, 12 November 2026. Analytic–variational system of reductions.
+[2] **Vlasov, A. (2026).** *Riemann Hypothesis Master system V10*, 12 November 2026. Analytic–variational system of reductions.
 
-3. **SAIR (2026).** *Mathathon: Old Problems, New Proofs. Quasi-Riemann Hypothesis* https://competition.sair.foundation/competitions/mathathon/problems/40
+[3] **SAIR (2026).** *Mathathon: Old Problems, New Proofs. Quasi-Riemann Hypothesis* https://competition.sair.foundation/competitions/mathathon/problems/40
 
-4. **Vlasov, A. (2026).** *A Formal Bridge from a Quasi‐Riemann Zero‐Free Region*, V10.3, 15 November 2026. 
+[4] **Vlasov, A. (2026).** *A Formal Bridge from a Quasi‐Riemann Zero‐Free Region*, V10.3, 15 November 2026. 
 https://github.com/toandreyras/Formal-Bridge-from-a-Quasi-Riemann/wiki/A-Formal-Bridge-from-a-Quasi%E2%80%90Riemann-Zero%E2%80%90Free-Region `Task 40`
-
 Note: `Task 40` {Formal Bridge} → *RH Integration*, R10.3’s appendix.
 
 [5] **Nyman, B. (1950).** *On the One-Dimensional Translation Group and Semi-Group in Certain Function Spaces*.

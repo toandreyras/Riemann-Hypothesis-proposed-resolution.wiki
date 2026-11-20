@@ -153,12 +153,11 @@ $$
 \varepsilon_* := \min\lbrace\Delta_* - \omega, \sigma\rbrace \gt 0, \qquad D_M := \lbrace s \in \mathbb{C} : \Re s \gt \beta_* - \varepsilon_* \rbrace. \tag{R10.3.14}
 $$
 
-
-The two exponent estimates imply the large-$Z$ decay
+The two exponent estimates imply the large-$`Z`$ decay
 
 $$
 \begin{aligned}
-f_\eta(Z) = O_\eta\left(Z^{C(\beta_*)-\varepsilon_*}\right) &&\text{(R10.3.15)}
+&&\text{(R10.3.15) } f_\eta(Z) = O_\eta\left(Z^{C(\beta_\ast)-\varepsilon_\ast}\right)
 \end{aligned}
 $$
 

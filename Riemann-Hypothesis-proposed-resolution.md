@@ -289,9 +289,9 @@ $$
 
 Cauchy–Schwarz therefore gives, for every $`N \geq 2`$,
 
-> $$
-> d_N^2 \geq c_\rho := \frac{2\beta - 1}{\beta^2 + \gamma^2} \gt 0. \tag{R10.3.33}
-> $$
+$$
+d_N^2 \geq c_\rho := \frac{2\beta - 1}{\beta^2 + \gamma^2} \gt 0. \tag{R10.3.33}
+$$
 
 The obstruction is pointwise in the selected zero; no uniform positive lower bound over all zeros is asserted.
 
@@ -305,9 +305,9 @@ $$
 
 The direct implication is
 
-> $$
-> \text{Concrete Mellin annihilation} + \text{Bessel bound} + C^* \Longrightarrow \mathrm{RH}. \tag{R10.3.35}
-> $$
+$$
+\text{Concrete Mellin annihilation} + \text{Bessel bound} + C^* \Longrightarrow \mathrm{RH}. \tag{R10.3.35}
+$$
 
 Indeed, a zero with $`\beta \gt 1/2`$ would force $`d_N^2 \geq c_\rho \gt 0`$ for all $`N`$, contradicting (R10.3.34); the symmetry $`\rho \mapsto 1 - \rho`$ excludes zeros with $`\beta \lt 1/2`$.
 
@@ -399,9 +399,9 @@ $$
 
 including equality of zero multiplicities and the absence of extraneous factors or cancellations. Since the spectrum of a self-adjoint operator is real, (R10.3.48) would force every zero of $`\Xi`$, hence every $`\lambda_\rho`$, to be real. Therefore
 
-> $$
-> E^* \Longrightarrow \mathrm{RH}. \tag{R10.3.49}
-> $$
+$$
+E^* \Longrightarrow \mathrm{RH}. \tag{R10.3.49}
+$$
 
 The operator, its domain, self-adjointness, compactness, trace-class property, and determinant identity are all open construction obligations. Defining a diagonal operator on $`\ell^2`$ using the unknown zero ordinates is not an independent realization.
 
@@ -421,18 +421,9 @@ $$
 
 Here $`F_{40}`$ is the coordinate/functional-equation implication (R10.3.24)–(R10.3.26), while $`G_{BD}`$ is the variational closure implication (R10.3.33)–(R10.3.35). These are proof-dependency maps between certificates. They are not claimed to be a formally constructed object of `CategoryTheory.Functor` in Lean.
 
-There is no valid implication
-
-$$
-Q_{7/8} \not\Longrightarrow C^*, \qquad Q_{7/8} \not\Longrightarrow D^*, \qquad Q_{7/8} \not\Longrightarrow E^*.
-$$
-
-
-There is no valid implication
-
-$$
-Q_{7/8} \not\Longrightarrow C^*, \qquad Q_{7/8} \not\Longrightarrow D^*, \qquad Q_{7/8} \not\Longrightarrow E^*, \qquad Q_{7/8} \not\Longrightarrow \mathrm{RH} \tag{R10.3.52}
-$$
+```math
+Q_{7/8} \nRightarrow C^{*}, \qquad Q_{7/8} \nRightarrow D^{*}, \qquad Q_{7/8} \nRightarrow E^{*}, \qquad Q_{7/8} \nRightarrow \mathrm{RH} \tag{R10.3.52}
+```
 
 from the stated hypotheses alone. In particular, the strip $`\lvert\Im\lambda_\rho\rvert \leq 3/8`$ does not imply $`\Im\lambda_\rho = 0`$.
 
@@ -442,13 +433,13 @@ from the stated hypotheses alone. In particular, the strip $`\lvert\Im\lambda_\r
 
 The current master system has three independent possible closure paths:
 
-> $$
-> \begin{aligned}
-> &\mathsf{Mellin}_{BD} + \mathsf{Bessel}_{BD} + C^* \Longrightarrow \mathrm{RH}, \\
-> &\mathsf{WeilBridge} + D^* \Longrightarrow \mathrm{RH}, \\
-> &E^* \Longrightarrow \mathrm{RH}.
-> \end{aligned} \tag{R10.3.53}
-> $$
+$$
+\begin{aligned}
+&\mathsf{Mellin}_{BD} + \mathsf{Bessel}_{BD} + C^* \Longrightarrow \mathrm{RH}, \\
+&\mathsf{WeilBridge} + D^* \Longrightarrow \mathrm{RH}, \\
+&E^* \Longrightarrow \mathrm{RH}.
+\end{aligned} \tag{R10.3.53}
+$$
 
 Task 40 supplies an auxiliary zero-free input and localization certificate; it is not a fourth completed RH closure route. A proof is complete only when at least one closure goal and every bridge used by that route have been proved independently.
 
